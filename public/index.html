@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NezStartup — Where Ideas Become Reality</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Cursor follower -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Grain overlay -->
+    <div class="grain-overlay"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">
+                <span class="logo-mark">N</span>
+                <span class="logo-text">NezStartup</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#pillars" class="nav-link">What We Do</a>
+                <a href="#community" class="nav-link">Community</a>
+                <a href="#impact" class="nav-link">Impact</a>
+                <a href="#contact" class="nav-link nav-link--cta">Join Us</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <canvas id="heroCanvas"></canvas>
+        </div>
+        <div class="hero-content">
+            <div class="hero-eyebrow" data-animate="fade-up" data-delay="0">
+                <span class="eyebrow-line"></span>
+                <span>Talent · Experience · Resources</span>
+            </div>
+            <h1 class="hero-title" data-animate="fade-up" data-delay="1">
+                <span class="title-line">Where bold</span>
+                <span class="title-line title-line--accent">ideas</span>
+                <span class="title-line">become</span>
+                <span class="title-line title-line--outline">reality.</span>
+            </h1>
+            <p class="hero-subtitle" data-animate="fade-up" data-delay="2">
+                The platform uniting entrepreneurs, innovators, professionals 
+                and investors to explore opportunities and transform visions 
+                into ventures that matter.
+            </p>
+            <div class="hero-actions" data-animate="fade-up" data-delay="3">
+                <a href="#contact" class="btn btn--primary">
+                    <span>Start Your Journey</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+                <a href="#about" class="btn btn--ghost">Explore More</a>
+            </div>
+        </div>
+        <div class="hero-scroll" data-animate="fade-up" data-delay="4">
+            <div class="scroll-indicator">
+                <span class="scroll-dot"></span>
+            </div>
+            <span>Scroll to discover</span>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <section class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-content">
+                <span>Innovate</span><span class="marquee-dot">&#9670;</span>
+                <span>Connect</span><span class="marquee-dot">&#9670;</span>
+                <span>Build</span><span class="marquee-dot">&#9670;</span>
+                <span>Grow</span><span class="marquee-dot">&#9670;</span>
+                <span>Disrupt</span><span class="marquee-dot">&#9670;</span>
+                <span>Scale</span><span class="marquee-dot">&#9670;</span>
+                <span>Transform</span><span class="marquee-dot">&#9670;</span>
+                <span>Lead</span><span class="marquee-dot">&#9670;</span>
+                <span>Innovate</span><span class="marquee-dot">&#9670;</span>
+                <span>Connect</span><span class="marquee-dot">&#9670;</span>
+                <span>Build</span><span class="marquee-dot">&#9670;</span>
+                <span>Grow</span><span class="marquee-dot">&#9670;</span>
+                <span>Disrupt</span><span class="marquee-dot">&#9670;</span>
+                <span>Scale</span><span class="marquee-dot">&#9670;</span>
+                <span>Transform</span><span class="marquee-dot">&#9670;</span>
+                <span>Lead</span><span class="marquee-dot">&#9670;</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-left">
+                    <span class="section-tag" data-animate="fade-up">01 / About</span>
+                    <h2 class="section-title" data-animate="fade-up" data-delay="1">
+                        We bring <em>people</em> together to build what's <em>next</em>.
+                    </h2>
+                </div>
+                <div class="about-right">
+                    <p class="about-text" data-animate="fade-up" data-delay="2">
+                        NezStartup is more than a platform — it's a movement. We exist at the intersection 
+                        of ambition and opportunity, creating the space where raw ideas meet the talent, 
+                        mentorship, and capital they need to flourish.
+                    </p>
+                    <p class="about-text" data-animate="fade-up" data-delay="3">
+                        Our mission is to democratize entrepreneurship by giving everyone — regardless 
+                        of background — the tools and connections to turn their vision into a venture 
+                        that contributes meaningfully to the world.
+                    </p>
+                    <div class="about-stats" data-animate="fade-up" data-delay="4">
+                        <div class="stat">
+                            <span class="stat-number" data-count="500">0</span><span class="stat-suffix">+</span>
+                            <span class="stat-label">Entrepreneurs Connected</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="120">0</span><span class="stat-suffix">+</span>
+                            <span class="stat-label">Ventures Launched</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="30">0</span><span class="stat-suffix">+</span>
+                            <span class="stat-label">Countries Reached</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pillars Section -->
+    <section class="pillars" id="pillars">
+        <div class="container">
+            <span class="section-tag" data-animate="fade-up">02 / What We Do</span>
+            <h2 class="section-title section-title--center" data-animate="fade-up" data-delay="1">
+                Four pillars. One <em>ecosystem</em>.
+            </h2>
+            <div class="pillars-grid">
+                <article class="pillar-card" data-animate="fade-up" data-delay="2">
+                    <div class="pillar-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.5"/>
+                            <circle cx="24" cy="16" r="6" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M12 38c0-6.627 5.373-12 12-12s12 5.373 12 12" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <span class="pillar-number">01</span>
+                    <h3 class="pillar-title">Meet</h3>
+                    <p class="pillar-desc">
+                        Connect with like-minded entrepreneurs, seasoned professionals, and visionary 
+                        investors through curated matchmaking and events designed for meaningful encounters.
+                    </p>
+                    <div class="pillar-line"></div>
+                </article>
+
+                <article class="pillar-card" data-animate="fade-up" data-delay="3">
+                    <div class="pillar-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <rect x="6" y="6" width="36" height="36" rx="4" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M6 18h36M18 18v24" stroke="currentColor" stroke-width="1.5"/>
+                            <circle cx="32" cy="30" r="4" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <span class="pillar-number">02</span>
+                    <h3 class="pillar-title">Share</h3>
+                    <p class="pillar-desc">
+                        Exchange knowledge, pitch ideas, and collaborate openly in a community built on 
+                        trust and mutual growth. Your next co-founder could be one conversation away.
+                    </p>
+                    <div class="pillar-line"></div>
+                </article>
+
+                <article class="pillar-card" data-animate="fade-up" data-delay="4">
+                    <div class="pillar-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M8 38V22l16-12 16 12v16a2 2 0 01-2 2H10a2 2 0 01-2-2z" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M18 40V28h12v12" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M24 10v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <span class="pillar-number">03</span>
+                    <h3 class="pillar-title">Learn</h3>
+                    <p class="pillar-desc">
+                        Access world-class workshops, mentorship programs, and resources that transform 
+                        raw potential into refined expertise. Build the skills your startup demands.
+                    </p>
+                    <div class="pillar-line"></div>
+                </article>
+
+                <article class="pillar-card" data-animate="fade-up" data-delay="5">
+                    <div class="pillar-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M24 4l6 12 13 2-9.5 9 2.5 13L24 34l-12 6 2.5-13L5 18l13-2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <span class="pillar-number">04</span>
+                    <h3 class="pillar-title">Network</h3>
+                    <p class="pillar-desc">
+                        Forge lasting relationships across industries and borders. Our global network 
+                        becomes your competitive advantage — opening doors you didn't know existed.
+                    </p>
+                    <div class="pillar-line"></div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section class="community" id="community">
+        <div class="community-bg">
+            <div class="community-gradient"></div>
+        </div>
+        <div class="container">
+            <div class="community-content">
+                <span class="section-tag section-tag--light" data-animate="fade-up">03 / Community</span>
+                <h2 class="section-title section-title--light" data-animate="fade-up" data-delay="1">
+                    Built for those who <em>dare</em> to create.
+                </h2>
+                <div class="community-roles" data-animate="fade-up" data-delay="2">
+                    <div class="role-chip">
+                        <span class="role-dot"></span>Entrepreneurs
+                    </div>
+                    <div class="role-chip">
+                        <span class="role-dot"></span>Innovators
+                    </div>
+                    <div class="role-chip">
+                        <span class="role-dot"></span>Professionals
+                    </div>
+                    <div class="role-chip">
+                        <span class="role-dot"></span>Investors
+                    </div>
+                    <div class="role-chip">
+                        <span class="role-dot"></span>Mentors
+                    </div>
+                    <div class="role-chip">
+                        <span class="role-dot"></span>Dreamers
+                    </div>
+                </div>
+                <div class="community-grid" data-animate="fade-up" data-delay="3">
+                    <div class="community-card">
+                        <div class="community-card-icon">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                <path d="M16 4v24M4 16h24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3>Pitch Nights</h3>
+                        <p>Present your idea to investors and mentors in an intimate, high-energy setting designed for real feedback.</p>
+                    </div>
+                    <div class="community-card">
+                        <div class="community-card-icon">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                <circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2"/>
+                                <path d="M16 10v6l4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3>Office Hours</h3>
+                        <p>One-on-one time with industry veterans who've been where you are — and know exactly how to help.</p>
+                    </div>
+                    <div class="community-card">
+                        <div class="community-card-icon">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                <path d="M4 24l8-8 5 5 11-11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M20 10h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Growth Labs</h3>
+                        <p>Intensive workshops focused on scaling — from product-market fit to fundraising, we cover the hard parts.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section class="impact" id="impact">
+        <div class="container">
+            <span class="section-tag" data-animate="fade-up">04 / Impact</span>
+            <h2 class="section-title" data-animate="fade-up" data-delay="1">
+                Contributing to society.<br>Changing the <em>world</em>.
+            </h2>
+            <div class="impact-grid" data-animate="fade-up" data-delay="2">
+                <div class="impact-item">
+                    <div class="impact-visual">
+                        <div class="impact-ring">
+                            <svg viewBox="0 0 120 120">
+                                <circle cx="60" cy="60" r="54" fill="none" stroke="var(--color-border)" stroke-width="2"/>
+                                <circle cx="60" cy="60" r="54" fill="none" stroke="var(--color-accent)" stroke-width="2" 
+                                    stroke-dasharray="339.29" stroke-dashoffset="339.29" class="impact-progress" data-progress="85"/>
+                            </svg>
+                            <span class="impact-percent">85%</span>
+                        </div>
+                    </div>
+                    <h3>Ventures Still Active After 2 Years</h3>
+                    <p>Our community support system ensures startups don't just launch — they last.</p>
+                </div>
+                <div class="impact-item">
+                    <div class="impact-visual">
+                        <div class="impact-ring">
+                            <svg viewBox="0 0 120 120">
+                                <circle cx="60" cy="60" r="54" fill="none" stroke="var(--color-border)" stroke-width="2"/>
+                                <circle cx="60" cy="60" r="54" fill="none" stroke="var(--color-accent-warm)" stroke-width="2" 
+                                    stroke-dasharray="339.29" stroke-dashoffset="339.29" class="impact-progress" data-progress="92"/>
+                            </svg>
+                            <span class="impact-percent">92%</span>
+                        </div>
+                    </div>
+                    <h3>Members Report Skill Growth</h3>
+                    <p>Real knowledge transfer happens here — not just networking small talk.</p>
+                </div>
+                <div class="impact-item">
+                    <div class="impact-visual">
+                        <div class="impact-ring">
+                            <svg viewBox="0 0 120 120">
+                                <circle cx="60" cy="60" r="54" fill="none" stroke="var(--color-border)" stroke-width="2"/>
+                                <circle cx="60" cy="60" r="54" fill="none" stroke="var(--color-accent-cool)" stroke-width="2" 
+                                    stroke-dasharray="339.29" stroke-dashoffset="339.29" class="impact-progress" data-progress="70"/>
+                            </svg>
+                            <span class="impact-percent">70%</span>
+                        </div>
+                    </div>
+                    <h3>Secured Funding Within 12 Months</h3>
+                    <p>Our investor network and pitch preparation give founders a real edge.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="testimonial-slider" id="testimonialSlider">
+                <div class="testimonial active" data-index="0">
+                    <blockquote class="testimonial-quote">
+                        "NezStartup didn't just connect me with investors — it connected me with a 
+                        co-founder, a mentor, and a community that believed in my vision before anyone else did."
+                    </blockquote>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AK</div>
+                        <div>
+                            <span class="author-name">Amara K.</span>
+                            <span class="author-role">Founder, GreenLoop Technologies</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial" data-index="1">
+                    <blockquote class="testimonial-quote">
+                        "The workshops alone were worth it. But the real magic? The late-night conversations 
+                        with people who get it. That's where breakthroughs happen."
+                    </blockquote>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RM</div>
+                        <div>
+                            <span class="author-name">Raj M.</span>
+                            <span class="author-role">CTO, DataMesh AI</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial" data-index="2">
+                    <blockquote class="testimonial-quote">
+                        "As an investor, I've found more promising startups through NezStartup in one year 
+                        than through five years of traditional deal flow. The curation is exceptional."
+                    </blockquote>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SL</div>
+                        <div>
+                            <span class="author-name">Sofia L.</span>
+                            <span class="author-role">Partner, Horizon Ventures</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-controls">
+                <button class="testimonial-btn" id="prevTestimonial" aria-label="Previous testimonial">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M16 10H4M4 10L9 5M4 10L9 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <div class="testimonial-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <button class="testimonial-btn" id="nextTestimonial" aria-label="Next testimonial">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA / Contact Section -->
+    <section class="cta" id="contact">
+        <div class="cta-bg">
+            <div class="cta-orb cta-orb--1"></div>
+            <div class="cta-orb cta-orb--2"></div>
+            <div class="cta-orb cta-orb--3"></div>
+        </div>
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title" data-animate="fade-up">
+                    Ready to build<br>something <em>extraordinary</em>?
+                </h2>
+                <p class="cta-subtitle" data-animate="fade-up" data-delay="1">
+                    Join a global community of creators, builders, and believers. 
+                    Your next chapter starts here.
+                </p>
+                <div class="cta-form" data-animate="fade-up" data-delay="2">
+                    <div class="form-group">
+                        <input type="email" id="emailInput" class="form-input" placeholder="Enter your email address" required>
+                        <button class="btn btn--primary btn--form" id="submitBtn">
+                            <span>Get Started</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <span class="form-note">Free to join. No credit card required. Unsubscribe anytime.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <span class="logo-mark">N</span>
+                        <span class="logo-text">NezStartup</span>
+                    </a>
+                    <p class="footer-desc">
+                        Bringing together talent, experience, and resources 
+                        to transform ideas into impact.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Platform</h4>
+                    <a href="#about">About</a>
+                    <a href="#pillars">What We Do</a>
+                    <a href="#community">Community</a>
+                    <a href="#impact">Impact</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <a href="#">Blog</a>
+                    <a href="#">Events</a>
+                    <a href="#">Workshops</a>
+                    <a href="#">Podcast</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <a href="#">Twitter / X</a>
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Newsletter</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 NezStartup. All rights reserved.</span>
+                <div class="footer-legal">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
